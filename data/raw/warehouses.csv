@@ -1,0 +1,5 @@
+warehouse_id,warehouse_name,city,region,capacity_sqft,accuracy_pct,avg_pick_time_min
+WH-Alpha,WH Alpha,Chicago,North,120000,99.5,11.2
+WH-Beta,WH Beta,Dallas,South,150000,99.2,13.8
+WH-Gamma,WH Gamma,Seattle,West,90000,99.7,9.5
+WH-Delta,WH Delta,Atlanta,East,100000,98.9,14.5

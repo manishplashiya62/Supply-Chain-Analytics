@@ -1,0 +1,149 @@
+customer_id,customer_name,segment,city,state,region,email,phone
+CUST-1001,Linda Smith,Home Office,Denver,CO,West,william1@email.com,+1-450-328-3286
+CUST-1002,Linda Martinez,Consumer,Phoenix,AZ,West,joseph2@email.com,+1-632-132-1488
+CUST-1003,Michael Brown,Home Office,Boston,MA,East,charlotte3@email.com,+1-227-674-4257
+CUST-1004,Mia Miller,Consumer,Phoenix,AZ,West,thomas4@email.com,+1-803-384-1106
+CUST-1005,Isabella Garcia,Corporate,Chicago,IL,North,david5@email.com,+1-420-881-6514
+CUST-1006,Robert Miller,Consumer,Boston,MA,East,sophia6@email.com,+1-552-718-5333
+CUST-1007,Thomas Martinez,Consumer,New York,NY,East,richard7@email.com,+1-280-665-5803
+CUST-1008,Charlotte Garcia,Home Office,Denver,CO,West,michael8@email.com,+1-921-171-1750
+CUST-1009,Emma Jones,Consumer,Denver,CO,West,emma9@email.com,+1-303-489-5554
+CUST-1010,Sophia Williams,Corporate,Miami,FL,South,sophia10@email.com,+1-414-786-5374
+CUST-1012,Thomas Miller,Corporate,Chicago,IL,North,mia12@email.com,+1-424-801-6313
+CUST-1013,Emma Smith,Corporate,New York,NY,East,richard13@email.com,+1-474-167-4456
+CUST-1014,John Brown,Home Office,Seattle,WA,West,ava14@email.com,+1-605-758-8517
+CUST-1015,William Williams,Consumer,Chicago,IL,North,mia15@email.com,+1-751-369-8019
+CUST-1016,Richard Garcia,Consumer,Seattle,WA,West,david16@email.com,+1-721-605-2489
+CUST-1017,Linda Williams,Home Office,New York,NY,East,sarah17@email.com,+1-896-532-2040
+CUST-1018,Richard Wilson,Corporate,Atlanta,GA,East,daniel18@email.com,+1-457-666-1188
+CUST-1019,Linda Martinez,Corporate,Denver,CO,West,john19@email.com,+1-314-400-8123
+CUST-1020,Thomas Smith,Home Office,Chicago,IL,North,william20@email.com,+1-712-880-3927
+CUST-1021,Linda Jones,Home Office,Los Angeles,CA,West,daniel21@email.com,+1-823-303-3504
+CUST-1022,Sarah Martinez,Home Office,Houston,TX,South,james22@email.com,+1-813-431-9005
+CUST-1023,Linda Garcia,Corporate,New York,NY,East,emma23@email.com,+1-259-346-2290
+CUST-1024,Ava Johnson,Home Office,Boston,MA,East,david24@email.com,+1-331-775-8787
+CUST-1025,Sarah Jones,Home Office,Los Angeles,CA,West,charlotte25@email.com,+1-633-316-9835
+CUST-1026,Michael Jones,Corporate,Phoenix,AZ,West,customer1026@email.com,+1-648-629-8397
+CUST-1027,Emma Brown,Consumer,Boston,MA,East,john27@email.com,+1-221-702-4770
+CUST-1028,Emma Smith,Consumer,Seattle,WA,West,mary28@email.com,+1-434-169-1514
+CUST-1029,Robert Martinez,Consumer,Houston,TX,South,william29@email.com,+1-885-597-4510
+CUST-1030,David Wilson,Home Office,Los Angeles,CA,West,ava30@email.com,+1-448-903-8749
+CUST-1031,Michael Johnson,Consumer,Atlanta,GA,East,isabella31@email.com,+1-562-533-7735
+CUST-1032,Mary Johnson,Consumer,Miami,FL,South,richard32@email.com,+1-945-447-2790
+CUST-1033,Michael Brown,Home Office,Detroit,MI,North,thomas33@email.com,+1-343-532-4006
+CUST-1034,Thomas Brown,Consumer,Dallas,TX,South,thomas34@email.com,+1-763-200-1828
+CUST-1035,Mia Smith,Consumer,Denver,CO,West,emma35@email.com,+1-370-516-8956
+CUST-1036,Michael Miller,Consumer,Miami,FL,South,sarah36@email.com,+1-588-102-7396
+CUST-1037,Thomas Jones,Corporate,Dallas,TX,South,mia37@email.com,+1-877-835-8973
+CUST-1038,Michael Jones,Consumer,Chicago,IL,North,mary38@email.com,+1-793-853-9883
+CUST-1039,John Smith,Consumer,New York,NY,East,joseph39@email.com,+1-688-614-9701
+CUST-1040,Mary Martinez,Consumer,Chicago,IL,North,sarah40@email.com,+1-270-709-2113
+CUST-1042,Robert Miller,Home Office,Seattle,WA,West,joseph42@email.com,+1-778-635-6183
+CUST-1043,Michael Garcia,Consumer,Dallas,TX,South,william43@email.com,+1-605-234-5915
+CUST-1044,John Johnson,Consumer,Miami,FL,South,thomas44@email.com,+1-836-676-2638
+CUST-1045,Mia Brown,Home Office,Boston,MA,East,william45@email.com,+1-335-457-2127
+CUST-1046,Sophia Jones,Consumer,Detroit,MI,North,thomas46@email.com,+1-756-820-5956
+CUST-1047,Daniel Smith,Home Office,Seattle,WA,West,mia47@email.com,+1-506-779-2697
+CUST-1048,William Johnson,Consumer,Chicago,IL,North,mia48@email.com,+1-359-378-5616
+CUST-1049,Michael Garcia,Consumer,Seattle,WA,West,william49@email.com,+1-717-600-5114
+CUST-1050,Robert Miller,Corporate,New York,NY,East,mary50@email.com,+1-203-441-3143
+CUST-1051,William Williams,Home Office,Denver,CO,West,thomas51@email.com,+1-764-822-8007
+CUST-1052,James Johnson,Consumer,Los Angeles,CA,West,david52@email.com,+1-758-136-7049
+CUST-1053,Mia Williams,Corporate,Seattle,WA,West,david53@email.com,+1-242-415-6974
+CUST-1054,Sophia Brown,Home Office,New York,NY,East,emma54@email.com,+1-882-205-6794
+CUST-1055,Isabella Wilson,Home Office,Los Angeles,CA,West,david55@email.com,+1-442-985-3662
+CUST-1056,Isabella Smith,Consumer,Chicago,IL,North,john56@email.com,+1-621-921-5065
+CUST-1057,Sarah Johnson,Corporate,Dallas,TX,South,mary57@email.com,+1-681-327-4269
+CUST-1058,Sophia Jones,Consumer,Miami,FL,South,emma58@email.com,+1-224-775-4164
+CUST-1059,John Jones,Consumer,Atlanta,GA,East,william59@email.com,+1-559-756-9346
+CUST-1060,Mia Garcia,Consumer,Atlanta,GA,East,linda60@email.com,+1-467-282-5349
+CUST-1061,Linda Wilson,Corporate,New York,NY,East,sophia61@email.com,+1-946-905-6139
+CUST-1062,Charlotte Martinez,Consumer,Atlanta,GA,East,richard62@email.com,+1-790-294-5173
+CUST-1063,Isabella Smith,Home Office,New York,NY,East,mia63@email.com,+1-903-836-4228
+CUST-1064,Isabella Johnson,Home Office,Houston,TX,South,john64@email.com,+1-838-421-3041
+CUST-1065,Olivia Martinez,Corporate,Phoenix,AZ,West,isabella65@email.com,+1-534-512-5844
+CUST-1066,David Brown,Corporate,Los Angeles,CA,West,richard66@email.com,+1-893-866-3851
+CUST-1067,Joseph Jones,Corporate,Seattle,WA,West,mia67@email.com,+1-200-411-5700
+CUST-1068,Isabella Wilson,Home Office,Detroit,MI,North,john68@email.com,+1-676-552-8244
+CUST-1069,Michael Martinez,Corporate,Denver,CO,West,sarah69@email.com,+1-874-186-5649
+CUST-1070,Charlotte Garcia,Consumer,Los Angeles,CA,West,emma70@email.com,+1-888-417-4680
+CUST-1071,David Smith,Consumer,Detroit,MI,North,emma71@email.com,+1-686-725-2193
+CUST-1072,Isabella Wilson,Consumer,Miami,FL,South,richard72@email.com,+1-706-509-4997
+CUST-1073,James Johnson,Corporate,Chicago,IL,North,emma73@email.com,+1-380-923-9486
+CUST-1074,Mary Martinez,Consumer,Miami,FL,South,linda74@email.com,+1-667-236-8612
+CUST-1075,Daniel Martinez,Home Office,Denver,CO,West,john75@email.com,+1-973-553-9270
+CUST-1076,Mia Davis,Consumer,Atlanta,GA,East,ava76@email.com,+1-660-365-5050
+CUST-1077,William Martinez,Corporate,Denver,CO,West,emma77@email.com,+1-481-550-2269
+CUST-1078,Olivia Brown,Corporate,Phoenix,AZ,West,john78@email.com,+1-527-653-2320
+CUST-1079,David Brown,Corporate,Chicago,IL,North,david79@email.com,+1-923-319-2052
+CUST-1080,Isabella Garcia,Home Office,Atlanta,GA,East,thomas80@email.com,+1-625-163-4388
+CUST-1081,Richard Wilson,Home Office,Atlanta,GA,East,james81@email.com,+1-983-689-7232
+CUST-1082,James Garcia,Corporate,Miami,FL,South,richard82@email.com,+1-629-651-9947
+CUST-1083,Emma Davis,Consumer,Seattle,WA,West,william83@email.com,+1-646-597-1475
+CUST-1084,John Miller,Home Office,Atlanta,GA,East,sarah84@email.com,+1-678-230-9751
+CUST-1085,Richard Wilson,Home Office,New York,NY,East,james85@email.com,+1-285-758-8022
+CUST-1086,Thomas Williams,Consumer,Chicago,IL,North,william86@email.com,+1-588-435-4467
+CUST-1087,John Garcia,Corporate,Miami,FL,South,william87@email.com,+1-970-951-7906
+CUST-1088,Robert Davis,Consumer,Dallas,TX,South,mia88@email.com,+1-253-458-4673
+CUST-1089,Robert Smith,Consumer,Denver,CO,West,emma89@email.com,+1-404-959-1333
+CUST-1090,David Brown,Consumer,Seattle,WA,West,ava90@email.com,+1-885-217-4571
+CUST-1091,William Garcia,Consumer,Miami,FL,South,charlotte91@email.com,+1-821-865-2876
+CUST-1092,Olivia Johnson,Home Office,Chicago,IL,North,james92@email.com,+1-519-689-7149
+CUST-1093,Michael Johnson,Home Office,Atlanta,GA,East,emma93@email.com,+1-304-813-5941
+CUST-1094,Charlotte Johnson,Home Office,Denver,CO,West,mary94@email.com,+1-555-645-8018
+CUST-1095,Sophia Johnson,Home Office,Denver,CO,West,john95@email.com,+1-212-969-7882
+CUST-1096,Linda Miller,Corporate,Miami,FL,South,thomas96@email.com,+1-924-256-8135
+CUST-1097,Daniel Jones,Home Office,Chicago,IL,North,mia97@email.com,+1-993-595-8616
+CUST-1098,Joseph Jones,Corporate,Atlanta,GA,East,emma98@email.com,+1-288-385-8385
+CUST-1099,Thomas Wilson,Home Office,Detroit,MI,North,richard99@email.com,+1-544-129-9098
+CUST-1100,Sarah Davis,Consumer,Houston,TX,South,sophia100@email.com,+1-464-448-5581
+CUST-1101,William Martinez,Consumer,Seattle,WA,West,daniel101@email.com,+1-395-187-4954
+CUST-1102,Isabella Davis,Home Office,Phoenix,AZ,West,emma102@email.com,+1-907-587-9041
+CUST-1103,James Johnson,Corporate,Miami,FL,South,emma103@email.com,+1-614-808-4986
+CUST-1104,Joseph Garcia,Corporate,Dallas,TX,South,mia104@email.com,+1-743-452-7971
+CUST-1105,Mia Garcia,Corporate,Phoenix,AZ,West,thomas105@email.com,+1-477-413-5118
+CUST-1106,Linda Brown,Corporate,Detroit,MI,North,linda106@email.com,+1-960-648-4033
+CUST-1107,Michael Davis,Corporate,Detroit,MI,North,joseph107@email.com,+1-978-637-5636
+CUST-1108,Michael Jones,Consumer,Boston,MA,East,sophia108@email.com,+1-383-409-1231
+CUST-1109,Mia Williams,Corporate,Phoenix,AZ,West,mary109@email.com,+1-255-666-5786
+CUST-1110,David Davis,Consumer,Phoenix,AZ,West,james110@email.com,+1-787-391-8690
+CUST-1111,Thomas Garcia,Consumer,Miami,FL,South,mary111@email.com,+1-458-982-8827
+CUST-1112,Robert Miller,Corporate,Boston,MA,East,robert112@email.com,+1-790-744-1878
+CUST-1113,David Wilson,Corporate,Chicago,IL,North,robert113@email.com,+1-454-221-7818
+CUST-1114,Charlotte Wilson,Consumer,Seattle,WA,West,daniel114@email.com,+1-589-561-8253
+CUST-1115,Joseph Miller,Corporate,Dallas,TX,South,joseph115@email.com,+1-835-161-2625
+CUST-1116,Michael Jones,Home Office,Detroit,MI,North,robert116@email.com,+1-360-345-3847
+CUST-1117,Robert Williams,Consumer,Los Angeles,CA,West,isabella117@email.com,+1-661-805-8699
+CUST-1118,Mary Brown,Corporate,Dallas,TX,South,olivia118@email.com,+1-919-980-8438
+CUST-1119,Emma Jones,Home Office,Boston,MA,East,joseph119@email.com,+1-877-923-4241
+CUST-1120,Linda Martinez,Consumer,Atlanta,GA,East,david120@email.com,+1-472-946-3330
+CUST-1121,Mary Williams,Corporate,Boston,MA,East,charlotte121@email.com,+1-966-944-5728
+CUST-1122,Linda Davis,Home Office,Miami,FL,South,olivia122@email.com,+1-916-512-5460
+CUST-1123,Mia Davis,Corporate,Los Angeles,CA,West,robert123@email.com,+1-812-140-8078
+CUST-1124,John Wilson,Corporate,Phoenix,AZ,West,james124@email.com,+1-293-334-1339
+CUST-1125,William Wilson,Consumer,Denver,CO,West,sarah125@email.com,+1-681-631-8245
+CUST-1126,Sarah Wilson,Corporate,Dallas,TX,South,ava126@email.com,+1-293-581-6700
+CUST-1127,John Garcia,Home Office,Atlanta,GA,East,linda127@email.com,+1-364-437-7744
+CUST-1128,Ava Jones,Home Office,Phoenix,AZ,West,richard128@email.com,+1-978-663-1601
+CUST-1129,Robert Garcia,Corporate,Miami,FL,South,john129@email.com,+1-318-891-7622
+CUST-1130,James Martinez,Corporate,Los Angeles,CA,West,isabella130@email.com,+1-255-292-9494
+CUST-1131,Charlotte Davis,Home Office,Houston,TX,South,thomas131@email.com,+1-978-152-4335
+CUST-1132,Mia Williams,Corporate,Dallas,TX,South,thomas132@email.com,+1-915-596-2989
+CUST-1133,Charlotte Brown,Home Office,New York,NY,East,sarah133@email.com,+1-518-664-1224
+CUST-1134,Isabella Johnson,Consumer,Los Angeles,CA,West,linda134@email.com,+1-672-220-3522
+CUST-1135,Olivia Martinez,Home Office,Miami,FL,South,william135@email.com,+1-625-954-8905
+CUST-1136,Emma Davis,Home Office,Miami,FL,South,david136@email.com,+1-592-295-9327
+CUST-1137,David Johnson,Corporate,Phoenix,AZ,West,isabella137@email.com,+1-548-906-9318
+CUST-1138,James Jones,Home Office,Dallas,TX,South,olivia138@email.com,+1-801-693-9022
+CUST-1139,Thomas Martinez,Corporate,Chicago,IL,North,sophia139@email.com,+1-540-665-9903
+CUST-1140,Thomas Garcia,Consumer,Atlanta,GA,East,emma140@email.com,+1-785-492-4826
+CUST-1141,Mary Garcia,Home Office,Atlanta,GA,East,ava141@email.com,+1-922-930-7246
+CUST-1142,David Davis,Consumer,Atlanta,GA,East,david142@email.com,+1-714-704-6439
+CUST-1143,Thomas Johnson,Home Office,Boston,MA,East,thomas143@email.com,+1-215-839-3361
+CUST-1144,David Johnson,Corporate,Atlanta,GA,East,william144@email.com,+1-546-738-7512
+CUST-1145,Robert Garcia,Home Office,Denver,CO,West,mia145@email.com,+1-589-424-8994
+CUST-1146,Mary Wilson,Consumer,Los Angeles,CA,West,emma146@email.com,+1-846-800-5708
+CUST-1147,Robert Miller,Consumer,Detroit,MI,North,linda147@email.com,+1-654-270-5906
+CUST-1148,Mary Garcia,Consumer,New York,NY,East,olivia148@email.com,+1-567-483-8056
+CUST-1149,Emma Martinez,Corporate,Chicago,IL,North,joseph149@email.com,+1-898-911-3950
+CUST-1150,Sarah Johnson,Home Office,Chicago,IL,North,richard150@email.com,+1-834-799-4945

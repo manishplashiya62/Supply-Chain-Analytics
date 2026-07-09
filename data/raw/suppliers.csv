@@ -1,0 +1,5 @@
+supplier_id,supplier_name,reliability_rating,location,category_served
+SUP-01,Apex Tech Manufacturing,4.8,"San Jose, CA",Electronics
+SUP-02,Vanguard Apparel Corp,4.5,"Greensboro, NC",Apparel
+SUP-03,HomeStyle Suppliers,4.2,"Columbus, OH",Home & Kitchen
+SUP-04,Titan Auto Systems,4.6,"Detroit, MI",Automotive

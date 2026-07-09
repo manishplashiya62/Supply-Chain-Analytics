@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supply Chain Analytics Dashboard</title>
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-container">
+                    <i data-lucide="shuffle" class="logo-icon"></i>
+                    <span class="logo-text">LogiChain<span class="accent-dot">.</span></span>
+                </div>
+                <p class="subtitle">Supply Chain Intelligence</p>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <button class="nav-item active" data-tab="executive">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Executive Overview</span>
+                </button>
+                <button class="nav-item" data-tab="inventory">
+                    <i data-lucide="package"></i>
+                    <span>Inventory Optimization</span>
+                </button>
+                <button class="nav-item" data-tab="warehouse">
+                    <i data-lucide="warehouse"></i>
+                    <span>Warehouse Performance</span>
+                </button>
+                <button class="nav-item" data-tab="delivery">
+                    <i data-lucide="truck"></i>
+                    <span>Delivery Time Analysis</span>
+                </button>
+                <button class="nav-item" data-tab="logistics">
+                    <i data-lucide="route"></i>
+                    <span>Logistics & Cost</span>
+                </button>
+                <button class="nav-item" data-tab="data-viewer">
+                    <i data-lucide="database"></i>
+                    <span>Raw Data Viewer</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="user-avatar">DA</div>
+                    <div class="user-info">
+                        <span class="user-name">Data Analyst</span>
+                        <span class="user-role">Operations Manager</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Header & Global Filters -->
+            <header class="main-header">
+                <div class="header-title">
+                    <h1 id="dashboard-title">Executive Overview</h1>
+                    <p class="text-secondary" id="dashboard-subtitle">Monitor high-level supply chain KPIs and operational performance.</p>
+                </div>
+                
+                <div class="filter-bar">
+                    <div class="filter-group">
+                        <label for="filter-region"><i data-lucide="map-pin"></i> Region</label>
+                        <select id="filter-region" class="filter-select">
+                            <option value="all">All Regions</option>
+                            <option value="North">North</option>
+                            <option value="South">South</option>
+                            <option value="East">East</option>
+                            <option value="West">West</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="filter-warehouse"><i data-lucide="warehouse"></i> Warehouse</label>
+                        <select id="filter-warehouse" class="filter-select">
+                            <option value="all">All Warehouses</option>
+                            <option value="WH-Alpha">WH Alpha (Chicago)</option>
+                            <option value="WH-Beta">WH Beta (Dallas)</option>
+                            <option value="WH-Gamma">WH Gamma (Seattle)</option>
+                            <option value="WH-Delta">WH Delta (Atlanta)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="filter-category"><i data-lucide="tag"></i> Category</label>
+                        <select id="filter-category" class="filter-select">
+                            <option value="all">All Categories</option>
+                            <option value="Electronics">Electronics</option>
+                            <option value="Apparel">Apparel</option>
+                            <option value="Home & Kitchen">Home & Kitchen</option>
+                            <option value="Automotive">Automotive</option>
+                        </select>
+                    </div>
+                    
+                    <button class="btn btn-reset" id="reset-filters" title="Reset Filters">
+                        <i data-lucide="rotate-ccw"></i>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Dashboard Tab Content Containers -->
+            <div class="tab-content-wrapper">
+                
+                <!-- 1. EXECUTIVE OVERVIEW -->
+                <div class="tab-content active" id="tab-executive">
+                    <!-- KPI Cards Grid -->
+                    <div class="kpi-grid">
+                        <div class="kpi-card" data-trend="up">
+                            <div class="kpi-icon-wrapper blue">
+                                <i data-lucide="shopping-bag"></i>
+                            </div>
+                            <div class="kpi-data">
+                                <span class="kpi-label">Total Orders</span>
+                                <h3 class="kpi-value" id="exec-kpi-orders">1,245</h3>
+                                <span class="kpi-change"><i data-lucide="trending-up"></i> +12.4% <span class="text-muted">vs last month</span></span>
+                            </div>
+                        </div>
+                        <div class="kpi-card" data-trend="up">
+                            <div class="kpi-icon-wrapper green">
+                                <i data-lucide="dollar-sign"></i>
+                            </div>
+                            <div class="kpi-data">
+                                <span class="kpi-label">Total Revenue</span>
+                                <h3 class="kpi-value" id="exec-kpi-revenue">$348,200</h3>
+                                <span class="kpi-change"><i data-lucide="trending-up"></i> +8.2% <span class="text-muted">vs last month</span></span>
+                            </div>
+                        </div>
+                        <div class="kpi-card" data-trend="neutral">
+                            <div class="kpi-icon-wrapper purple">
+                                <i data-lucide="package-open"></i>
+                            </div>
+                            <div class="kpi-data">
+                                <span class="kpi-label">Inventory Value</span>
+                                <h3 class="kpi-value" id="exec-kpi-inv-value">$1,120,400</h3>
+                                <span class="kpi-change"><i data-lucide="minus"></i> Stock turnover optimal</span>
+                            </div>
+                        </div>
+                        <div class="kpi-card" data-trend="up">
+                            <div class="kpi-icon-wrapper emerald">
+                                <i data-lucide="check-circle-2"></i>
+                            </div>
+                            <div class="kpi-data">
+                                <span class="kpi-label">On-Time Delivery %</span>
+                                <h3 class="kpi-value" id="exec-kpi-otd">94.2%</h3>
+                                <span class="kpi-change"><i data-lucide="trending-up"></i> +1.5% <span class="text-muted">vs target (93%)</span></span>
+                            </div>
+                        </div>
+                        <div class="kpi-card" data-trend="down">
+                            <div class="kpi-icon-wrapper red">
+                                <i data-lucide="clock-alert"></i>
+                            </div>
+                            <div class="kpi-data">
+                                <span class="kpi-label">Delayed Orders</span>
+                                <h3 class="kpi-value" id="exec-kpi-delayed">72</h3>
+                                <span class="kpi-change negative"><i data-lucide="trending-down"></i> -8.4% <span class="text-muted">reduction</span></span>
+                            </div>
+                        </div>
+                        <div class="kpi-card" data-trend="neutral">
+                            <div class="kpi-icon-wrapper orange">
+                                <i data-lucide="percent"></i>
+                            </div>
+                            <div class="kpi-data">
+                                <span class="kpi-label">Warehouse Utilization</span>
+                                <h3 class="kpi-value" id="exec-kpi-util">78.5%</h3>
+                                <span class="kpi-change"><i data-lucide="alert-triangle"></i> Safe threshold (<85%)</span>
+                            </div>
+                        </div>
+                        <div class="kpi-card" data-trend="up">
+                            <div class="kpi-icon-wrapper gold">
+                                <i data-lucide="star"></i>
+                            </div>
+                            <div class="kpi-data">
+                                <span class="kpi-label">Customer Satisfaction</span>
+                                <h3 class="kpi-value" id="exec-kpi-csat">4.6/5.0</h3>
+                                <span class="kpi-change"><i data-lucide="trending-up"></i> +2.1% <span class="text-muted">improvement</span></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Charts Grid -->
+                    <div class="charts-grid-2">
+                        <div class="chart-container card">
+                            <div class="chart-header">
+                                <h3>Revenue & Order Trends</h3>
+                                <div class="chart-actions">
+                                    <span class="badge blue">Monthly</span>
+                                </div>
+                            </div>
+                            <div class="chart-body">
+                                <canvas id="chart-exec-trends"></canvas>
+                            </div>
+                        </div>
+                        
+                        <div class="chart-container card">
+                            <div class="chart-header">
+                                <h3>Regional Sales Performance</h3>
+                                <div class="chart-actions">
+                                    <span class="badge green">Live</span>
+                                </div>
+                            </div>
+                            <div class="chart-body">
+                                <canvas id="chart-exec-regional"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="charts-grid-2-1">
+                        <div class="chart-container card">
+                            <div class="chart-header">
+                                <h3>Top Performing Products</h3>
+                                <p class="chart-subtitle">Analyzed by units sold and margin contribution</p>
+                            </div>
+                            <div class="chart-body">
+                                <canvas id="chart-exec-products"></canvas>
+                            </div>
+                        </div>
+
+                        <div class="insights-panel card">
+                            <div class="panel-header">
+                                <i data-lucide="sparkles" class="icon-spark"></i>
+                                <h3>Dynamic Business Insights</h3>
+                            </div>
+                            <div class="panel-content" id="exec-insights">
+                                <!-- Dynamic insights will be injected here by JS -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. INVENTORY OPTIMIZATION -->
+                <div class="tab-content" id="tab-inventory">
+                    <div class="kpi-grid-4">
+                        <div class="kpi-card-mini">
+                            <div class="mini-kpi-header">
+                                <span>Current Stock (Units)</span>
+                                <i data-lucide="package" class="icon-blue"></i>
+                            </div>
+                            <h3 id="inv-kpi-stock">142,500</h3>
+                        </div>
+                        <div class="kpi-card-mini">
+                            <div class="mini-kpi-header">
+                                <span>Safety Stock Buffer</span>
+                                <i data-lucide="shield-check" class="icon-green"></i>
+                            </div>
+                            <h3 id="inv-kpi-safety">28,400</h3>
+                        </div>
+                        <div class="kpi-card-mini">
+                            <div class="mini-kpi-header">
+                                <span>Stock-Out Rate</span>
+                                <i data-lucide="trending-down" class="icon-green"></i>
+                            </div>
+                            <h3 id="inv-kpi-stockout">1.2%</h3>
+                        </div>
+                        <div class="kpi-card-mini">
+                            <div class="mini-kpi-header">
+                                <span>Overstock Ratio</span>
+                                <i data-lucide="alert-circle" class="icon-orange"></i>
+                            </div>
+                            <h3 id="inv-kpi-overstock">8.6%</h3>
+                        </div>
+                    </div>
+
+                    <div class="charts-grid-2">
+                        <div class="chart-container card">
+                            <div class="chart-header">
+                                <h3>Inventory Distribution by Warehouse</h3>
+                                <p class="chart-subtitle">Current stock value and capacity utilization</p>
+                            </div>
+                            <div class="chart-body">
+                                <canvas id="chart-inv-distribution"></canvas>
+                            </div>
+                        </div>
+                        
+                        <div class="chart-container card">
+                            <div class="chart-header">
+                                <h3>ABC Analysis</h3>
+                                <p class="chart-subtitle">Inventory classification by value contribution</p>
+                            </div>
+                            <div class="chart-body doughnut-body">
+                                <canvas id="chart-inv-abc"></canvas>
+                                <div class="abc-legend">
+                                    <div class="legend-item"><span class="bullet class-a"></span><strong>Class A:</strong> High value (70% revenue, 20% items)</div>
+                                    <div class="legend-item"><span class="bullet class-b"></span><strong>Class B:</strong> Moderate value (20% revenue, 30% items)</div>
+                                    <div class="legend-item"><span class="bullet class-c"></span><strong>Class C:</strong> Low value (10% revenue, 50% items)</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="table-container card">
+                        <div class="table-header">
+                            <div class="table-title">
+                                <h3>Critical Reorder & Replenishment Alerts</h3>
+                                <p class="chart-subtitle">Items currently below safety stock or approaching reorder points</p>
+                            </div>
+                            <button class="btn btn-sm btn-outline" id="btn-export-reorder"><i data-lucide="download"></i> Export CSV</button>
+                        </div>
+                        <div class="table-wrapper">
+                            <table class="data-table" id="reorder-table">
+                                <thead>
+                                    <tr>
+                                        <th>Product ID</th>
+                                        <th>Product Name</th>
+                                        <th>Category</th>
+                                        <th>Warehouse</th>
+                                        <th>Stock Level</th>
+                                        <th>Reorder Point</th>
+                                        <th>Safety Stock</th>
+                                        <th>Status</th>
+                                        <th>Supplier Lead Time</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Populated dynamically -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. WAREHOUSE PERFORMANCE -->
+                <div class="tab-content" id="tab-warehouse">
+                    <div class="kpi-grid-4">
+                        <div class="kpi-card-mini">
+                            <div class="mini-kpi-header">
+                                <span>Avg Space Utilization</span>
+                                <i data-lucide="percent" class="icon-purple"></i>
+                            </div>
+                            <h3 id="wh-kpi-util">78.5%</h3>
+                        </div>
+                        <div class="kpi-card-mini">
+                            <div class="mini-kpi-header">
+                                <span>Inventory Accuracy</span>
+                                <i data-lucide="target" class="icon-emerald"></i>
+                            </div>
+                            <h3 id="wh-kpi-accuracy">99.4%</h3>
+                        </div>
+                        <div class="kpi-card-mini">
+                            <div class="mini-kpi-header">
+                                <span>Avg Picking Time</span>
+                                <i data-lucide="clock" class="icon-blue"></i>
+                            </div>
+                            <h3 id="wh-kpi-picking">12.5 mins</h3>
+                        </div>
+                        <div class="kpi-card-mini">
+                            <div class="mini-kpi-header">
+                                <span>Order Processing Rate</span>
+                                <i data-lucide="zap" class="icon-gold"></i>
+                            </div>
+                            <h3 id="wh-kpi-rate">94.8%</h3>
+                        </div>
+                    </div>
+
+                    <div class="charts-grid-2">
+                        <div class="chart-container card">
+                            <div class="chart-header">
+                                <h3>Warehouse Storage capacity vs. Utilization</h3>
+                            </div>
+                            <div class="chart-body">
+                                <canvas id="chart-wh-capacity"></canvas>
+                            </div>
+                        </div>
+                        
+                        <div class="chart-container card">
+                            <div class="chart-header">
+                                <h3>Order Processing & Fulfillment Speeds (Days)</h3>
+                            </div>
+                            <div class="chart-body">
+                                <canvas id="chart-wh-speeds"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="warehouse-grid card">
+                        <div class="chart-header">
+                            <h3>Individual Warehouse Profiles</h3>
+                        </div>
+                        <div class="wh-profiles" id="warehouse-profiles-container">
+                            <!-- Injected dynamically -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. DELIVERY TIME ANALYSIS -->
+                <div class="tab-content" id="tab-delivery">
+                    <div class="kpi-grid-4">
+                        <div class="kpi-card-mini">
+                            <div class="mini-kpi-header">
+                                <span>Avg Delivery Days</span>
+                                <i data-lucide="calendar" class="icon-blue"></i>
+                            </div>
+                            <h3 id="del-kpi-days">4.2 Days</h3>
+                        </div>
+                        <div class="kpi-card-mini">
+                            <div class="mini-kpi-header">
+                                <span>On-Time Delivery (OTD)</span>
+                                <i data-lucide="shield-alert" class="icon-emerald"></i>
+                            </div>
+                            <h3 id="del-kpi-otd">94.2%</h3>
+                        </div>
+                        <div class="kpi-card-mini">
+                            <div class="mini-kpi-header">
+                                <span>Transit Time Variance</span>
+                                <i data-lucide="activity" class="icon-purple"></i>
+                            </div>
+                            <h3 id="del-kpi-variance">&plusmn; 0.8 Days</h3>
+                        </div>
+                        <div class="kpi-card-mini">
+                            <div class="mini-kpi-header">
+                                <span>Late Shipments</span>
+                                <i data-lucide="alert-octagon" class="icon-red"></i>
+                            </div>
+                            <h3 id="del-kpi-late">72</h3>
+                        </div>
+                    </div>
+
+                    <div class="charts-grid-2">
+                        <div class="chart-container card">
+                            <div class="chart-header">
+                                <h3>Delivery Time Distribution</h3>
+                                <p class="chart-subtitle">Frequency count of shipments by duration</p>
+                            </div>
+                            <div class="chart-body">
+                                <canvas id="chart-del-distribution"></canvas>
+                            </div>
+                        </div>
+                        
+                        <div class="chart-container card">
+                            <div class="chart-header">
+                                <h3>Courier Performance Matrix</h3>
+                                <p class="chart-subtitle">Comparing On-Time Delivery rates vs. Average Cost per shipment</p>
+                            </div>
+                            <div class="chart-body">
+                                <canvas id="chart-del-couriers"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="charts-grid-3">
+                        <div class="chart-container card">
+                            <div class="chart-header">
+                                <h3>Delay Reason Breakdown</h3>
+                            </div>
+                            <div class="chart-body small-chart">
+                                <canvas id="chart-del-reasons"></canvas>
+                            </div>
+                        </div>
+                        
+                        <div class="chart-container card col-span-2">
+                            <div class="chart-header">
+                                <h3>On-Time Delivery Trend (Weekly)</h3>
+                            </div>
+                            <div class="chart-body small-chart">
+                                <canvas id="chart-del-trend"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. LOGISTICS & COST -->
+                <div class="tab-content" id="tab-logistics">
+                    <div class="kpi-grid-4">
+                        <div class="kpi-card-mini">
+                            <div class="mini-kpi-header">
+                                <span>Total Shipping Cost</span>
+                                <i data-lucide="credit-card" class="icon-red"></i>
+                            </div>
+                            <h3 id="log-kpi-cost">$42,850</h3>
+                        </div>
+                        <div class="kpi-card-mini">
+                            <div class="mini-kpi-header">
+                                <span>Cost per Unit Shipped</span>
+                                <i data-lucide="tag" class="icon-blue"></i>
+                            </div>
+                            <h3 id="log-kpi-unit">$2.15</h3>
+                        </div>
+                        <div class="kpi-card-mini">
+                            <div class="mini-kpi-header">
+                                <span>Fleet Space Utilization</span>
+                                <i data-lucide="truck" class="icon-green"></i>
+                            </div>
+                            <h3 id="log-kpi-util">82.1%</h3>
+                        </div>
+                        <div class="kpi-card-mini">
+                            <div class="mini-kpi-header">
+                                <span>Carbon Emissions Index</span>
+                                <i data-lucide="leaf" class="icon-green"></i>
+                            </div>
+                            <h3 id="log-kpi-co2">1.82 CO2e</h3>
+                        </div>
+                    </div>
+
+                    <div class="charts-grid-2">
+                        <div class="chart-container card">
+                            <div class="chart-header">
+                                <h3>Transportation Mode Split</h3>
+                                <p class="chart-subtitle">Orders fulfilled by Air, Road, Sea, and Rail shipping modes</p>
+                            </div>
+                            <div class="chart-body doughnut-body">
+                                <canvas id="chart-log-modes"></canvas>
+                            </div>
+                        </div>
+                        
+                        <div class="chart-container card">
+                            <div class="chart-header">
+                                <h3>Route Profitability & Cost Index</h3>
+                                <p class="chart-subtitle">Top logistics lanes analyzed by shipping cost and delay index</p>
+                            </div>
+                            <div class="chart-body">
+                                <canvas id="chart-log-routes"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="charts-grid-2-1">
+                        <div class="chart-container card">
+                            <div class="chart-header">
+                                <h3>Weekly Logistics Cost vs. Distance</h3>
+                            </div>
+                            <div class="chart-body">
+                                <canvas id="chart-log-cost-trend"></canvas>
+                            </div>
+                        </div>
+
+                        <div class="insights-panel card">
+                            <div class="panel-header">
+                                <i data-lucide="lightbulb" class="icon-gold"></i>
+                                <h3>Logistics Cost Insights</h3>
+                            </div>
+                            <div class="panel-content" id="logistics-insights">
+                                <!-- Dynamic logistics insights -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. RAW DATA VIEWER -->
+                <div class="tab-content" id="tab-data-viewer">
+                    <div class="table-container card">
+                        <div class="table-header flex-column md-flex-row">
+                            <div class="table-title">
+                                <h3>Historical Supply Chain Order Database</h3>
+                                <p class="chart-subtitle">Interactive record viewer for ad-hoc queries and exports</p>
+                            </div>
+                            <div class="table-actions flex-wrap gap-2">
+                                <div class="search-box">
+                                    <i data-lucide="search"></i>
+                                    <input type="text" id="search-data" placeholder="Search orders, products, couriers...">
+                                </div>
+                                <button class="btn btn-primary" id="btn-export-all"><i data-lucide="download"></i> Download Dataset</button>
+                            </div>
+                        </div>
+                        
+                        <div class="table-wrapper select-table">
+                            <table class="data-table" id="main-data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Order ID</th>
+                                        <th>Date</th>
+                                        <th>Product Name</th>
+                                        <th>Category</th>
+                                        <th>Warehouse</th>
+                                        <th>Region</th>
+                                        <th>Units</th>
+                                        <th>Cost</th>
+                                        <th>Revenue</th>
+                                        <th>Courier</th>
+                                        <th>Transit (Days)</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Injected by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                        
+                        <div class="table-pagination">
+                            <span class="pagination-info" id="pagination-info">Showing 1 to 10 of 200 entries</span>
+                            <div class="pagination-controls">
+                                <button class="btn btn-sm btn-outline" id="prev-page" disabled><i data-lucide="chevron-left"></i> Previous</button>
+                                <div class="page-numbers" id="page-numbers">
+                                    <!-- Dynamic page numbers -->
+                                </div>
+                                <button class="btn btn-sm btn-outline" id="next-page">Next <i data-lucide="chevron-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast" id="toast">
+        <i data-lucide="info" class="toast-icon"></i>
+        <span class="toast-message" id="toast-message">Data successfully updated.</span>
+    </div>
+
+    <!-- Custom Javascript -->
+    <script src="app.js"></script>
+</body>
+</html>

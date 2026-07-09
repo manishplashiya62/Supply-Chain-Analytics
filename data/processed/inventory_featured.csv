@@ -1,0 +1,81 @@
+product_id,product_name,category,warehouse_id,current_stock,safety_stock,reorder_point,unit_cost,stock_turnover,last_replenished,stock_status,stock_value,days_of_supply,abc_class
+E-01,Smartwatch Elite,Electronics,WH-Gamma,704,196,344,95.0,9.76,2026-06-21,Overstock,66880.0,72.1,A
+H-05,Chef Knife Set,Home & Kitchen,WH-Beta,826,182,295,75.0,11.71,2026-07-03,Overstock,61950.0,70.5,A
+E-03,Ultra HD Projector,Electronics,WH-Beta,202,60,98,280.0,2.9,2026-06-28,Overstock,56560.0,69.4,A
+H-01,Precision Coffee Maker,Home & Kitchen,WH-Delta,467,139,242,85.0,2.82,2026-07-09,Overstock,39695.0,165.0,A
+E-02,Noise Cancelling Headphones,Electronics,WH-Gamma,329,112,156,120.0,7.02,2026-07-02,Overstock,39480.0,46.8,A
+H-05,Chef Knife Set,Home & Kitchen,WH-Alpha,508,192,309,75.0,8.81,2026-06-28,Optimal,38100.0,57.6,A
+E-03,Ultra HD Projector,Electronics,WH-Delta,123,42,68,280.0,8.2,2026-06-30,Overstock,34440.0,15.0,A
+E-02,Noise Cancelling Headphones,Electronics,WH-Delta,274,90,124,120.0,4.95,2026-06-20,Overstock,32880.0,55.2,A
+E-04,Wireless Mechanical Keyboard,Electronics,WH-Alpha,494,191,279,65.0,6.64,2026-06-27,Optimal,32110.0,74.3,A
+E-03,Ultra HD Projector,Electronics,WH-Alpha,111,72,122,280.0,4.26,2026-06-24,Reorder,31080.0,26.0,A
+E-02,Noise Cancelling Headphones,Electronics,WH-Alpha,255,165,270,120.0,2.39,2026-06-27,Reorder,30600.0,106.2,A
+H-02,Air Purifier Pro,Home & Kitchen,WH-Delta,271,165,277,110.0,6.31,2026-06-30,Reorder,29810.0,42.9,A
+E-04,Wireless Mechanical Keyboard,Electronics,WH-Gamma,433,199,270,65.0,5.71,2026-07-02,Optimal,28145.0,75.7,A
+A-01,All-Weather Jacket,Apparel,WH-Gamma,609,168,268,45.0,7.4,2026-06-20,Overstock,27405.0,82.2,A
+H-02,Air Purifier Pro,Home & Kitchen,WH-Alpha,248,116,175,110.0,7.12,2026-07-05,Optimal,27280.0,34.8,A
+A-03,Breathable Sneakers,Apparel,WH-Delta,486,132,228,55.0,10.27,2026-07-01,Overstock,26730.0,47.3,A
+A-01,All-Weather Jacket,Apparel,WH-Alpha,589,195,258,45.0,4.05,2026-06-24,Overstock,26505.0,145.1,A
+H-01,Precision Coffee Maker,Home & Kitchen,WH-Alpha,308,164,288,85.0,8.57,2026-07-07,Optimal,26180.0,35.9,A
+H-02,Air Purifier Pro,Home & Kitchen,WH-Beta,229,101,136,110.0,5.08,2026-06-29,Optimal,25190.0,45.0,A
+A-01,All-Weather Jacket,Apparel,WH-Beta,553,174,274,45.0,9.74,2026-07-05,Overstock,24885.0,56.7,A
+H-01,Precision Coffee Maker,Home & Kitchen,WH-Beta,280,60,100,85.0,7.3,2026-07-08,Overstock,23800.0,38.3,A
+E-03,Ultra HD Projector,Electronics,WH-Gamma,82,43,61,280.0,4.62,2026-06-25,Optimal,22960.0,17.7,A
+A-03,Breathable Sneakers,Apparel,WH-Beta,383,137,226,55.0,7.06,2026-07-04,Optimal,21065.0,54.2,A
+E-05,USB-C Hub Pro,Electronics,WH-Alpha,560,148,254,35.0,8.9,2026-07-04,Overstock,19600.0,62.9,A
+H-05,Chef Knife Set,Home & Kitchen,WH-Gamma,256,97,147,75.0,7.91,2026-06-24,Optimal,19200.0,32.3,A
+H-01,Precision Coffee Maker,Home & Kitchen,WH-Gamma,204,106,161,85.0,11.41,2026-07-03,Optimal,17340.0,17.9,B
+V-01,4K Dash Camera,Automotive,WH-Gamma,277,78,124,60.0,10.11,2026-06-30,Overstock,16620.0,27.4,B
+E-01,Smartwatch Elite,Electronics,WH-Delta,154,84,142,95.0,9.56,2026-07-04,Optimal,14630.0,16.1,B
+V-02,Portable Air Compressor,Automotive,WH-Alpha,480,156,280,30.0,11.18,2026-07-02,Optimal,14400.0,42.9,B
+A-05,Waterproof Backpack,Apparel,WH-Delta,391,133,213,35.0,4.73,2026-07-09,Overstock,13685.0,82.5,B
+V-04,LED Headlight Kit,Automotive,WH-Delta,390,158,208,35.0,8.11,2026-06-20,Overstock,13650.0,48.0,B
+V-04,LED Headlight Kit,Automotive,WH-Beta,389,130,217,35.0,8.18,2026-06-22,Optimal,13615.0,47.5,B
+V-01,4K Dash Camera,Automotive,WH-Beta,209,137,243,60.0,7.72,2026-06-21,Reorder,12540.0,27.0,B
+V-04,LED Headlight Kit,Automotive,WH-Gamma,351,139,191,35.0,11.03,2026-06-27,Overstock,12285.0,31.8,B
+A-05,Waterproof Backpack,Apparel,WH-Beta,343,122,210,35.0,4.79,2026-07-07,Optimal,12005.0,71.5,B
+H-04,Cast Iron Skillet Set,Home & Kitchen,WH-Gamma,297,79,133,40.0,3.48,2026-06-27,Overstock,11880.0,85.1,B
+A-03,Breathable Sneakers,Apparel,WH-Alpha,206,116,202,55.0,8.24,2026-07-07,Optimal,11330.0,25.0,B
+E-01,Smartwatch Elite,Electronics,WH-Alpha,119,65,96,95.0,2.22,2026-06-26,Optimal,11305.0,53.4,B
+A-02,Classic Hoodie,Apparel,WH-Gamma,422,142,236,25.0,8.43,2026-07-03,Optimal,10550.0,50.0,B
+A-01,All-Weather Jacket,Apparel,WH-Delta,227,169,228,45.0,9.88,2026-07-02,Reorder,10215.0,23.0,B
+A-04,Active Shorts,Apparel,WH-Delta,497,150,225,18.0,11.16,2026-07-01,Overstock,8946.0,44.5,B
+H-05,Chef Knife Set,Home & Kitchen,WH-Delta,116,102,136,75.0,4.87,2026-07-02,Reorder,8700.0,23.8,B
+A-05,Waterproof Backpack,Apparel,WH-Gamma,243,83,125,35.0,8.75,2026-06-27,Overstock,8505.0,27.7,B
+V-05,Jumper Cables Heavy Duty,Automotive,WH-Beta,427,185,258,18.0,9.69,2026-07-01,Optimal,7686.0,44.0,B
+H-03,Self-Heating Smart Mug,Home & Kitchen,WH-Beta,271,109,182,24.0,5.13,2026-07-08,Optimal,6504.0,52.7,B
+V-04,LED Headlight Kit,Automotive,WH-Alpha,174,78,140,35.0,7.08,2026-06-24,Optimal,6090.0,24.5,C
+H-03,Self-Heating Smart Mug,Home & Kitchen,WH-Delta,243,75,133,24.0,6.37,2026-07-02,Overstock,5832.0,38.1,C
+E-05,USB-C Hub Pro,Electronics,WH-Beta,166,82,124,35.0,5.67,2026-06-20,Optimal,5810.0,29.2,C
+V-05,Jumper Cables Heavy Duty,Automotive,WH-Delta,322,180,238,18.0,9.11,2026-06-21,Optimal,5796.0,35.3,C
+V-05,Jumper Cables Heavy Duty,Automotive,WH-Alpha,317,162,274,18.0,9.84,2026-06-20,Optimal,5706.0,32.2,C
+V-02,Portable Air Compressor,Automotive,WH-Gamma,183,99,156,30.0,11.64,2026-06-22,Optimal,5490.0,15.7,C
+H-03,Self-Heating Smart Mug,Home & Kitchen,WH-Gamma,211,114,171,24.0,11.66,2026-07-01,Optimal,5064.0,18.1,C
+V-05,Jumper Cables Heavy Duty,Automotive,WH-Gamma,268,166,257,18.0,8.05,2026-07-06,Optimal,4824.0,33.3,C
+V-02,Portable Air Compressor,Automotive,WH-Beta,159,108,182,30.0,5.35,2026-06-27,Reorder,4770.0,29.7,C
+V-03,Bluetooth OBD2 Scanner,Automotive,WH-Beta,213,133,215,22.0,11.47,2026-06-25,Reorder,4686.0,18.6,C
+V-03,Bluetooth OBD2 Scanner,Automotive,WH-Delta,210,52,75,22.0,9.66,2026-07-03,Overstock,4620.0,21.7,C
+A-02,Classic Hoodie,Apparel,WH-Alpha,178,138,180,25.0,3.14,2026-07-01,Reorder,4450.0,56.5,C
+H-03,Self-Heating Smart Mug,Home & Kitchen,WH-Alpha,176,69,108,24.0,5.54,2026-06-26,Optimal,4224.0,31.7,C
+V-01,4K Dash Camera,Automotive,WH-Delta,70,175,313,60.0,2.39,2026-06-27,Critical,4200.0,29.2,C
+A-04,Active Shorts,Apparel,WH-Alpha,229,109,181,18.0,11.54,2026-07-04,Optimal,4122.0,19.8,C
+E-04,Wireless Mechanical Keyboard,Electronics,WH-Beta,62,155,251,65.0,2.37,2026-07-09,Critical,4030.0,26.1,C
+A-04,Active Shorts,Apparel,WH-Gamma,212,161,239,18.0,7.62,2026-06-20,Reorder,3816.0,27.8,C
+H-04,Cast Iron Skillet Set,Home & Kitchen,WH-Delta,94,65,92,40.0,2.75,2026-06-24,Optimal,3760.0,34.1,C
+A-02,Classic Hoodie,Apparel,WH-Beta,150,59,89,25.0,4.22,2026-06-30,Optimal,3750.0,35.5,C
+H-04,Cast Iron Skillet Set,Home & Kitchen,WH-Alpha,89,65,98,40.0,9.46,2026-06-22,Reorder,3560.0,9.4,C
+V-01,4K Dash Camera,Automotive,WH-Alpha,58,146,261,60.0,5.84,2026-06-28,Critical,3480.0,9.9,C
+A-02,Classic Hoodie,Apparel,WH-Delta,139,54,97,25.0,9.12,2026-07-07,Optimal,3475.0,15.2,C
+V-03,Bluetooth OBD2 Scanner,Automotive,WH-Alpha,154,96,156,22.0,2.85,2026-06-25,Reorder,3388.0,53.8,C
+A-05,Waterproof Backpack,Apparel,WH-Alpha,78,57,82,35.0,3.55,2026-06-29,Reorder,2730.0,21.9,C
+E-05,USB-C Hub Pro,Electronics,WH-Delta,76,192,328,35.0,8.39,2026-07-05,Critical,2660.0,9.0,C
+E-05,USB-C Hub Pro,Electronics,WH-Gamma,74,185,300,35.0,11.68,2026-07-04,Critical,2590.0,6.3,C
+A-03,Breathable Sneakers,Apparel,WH-Gamma,45,114,193,55.0,10.78,2026-06-26,Critical,2475.0,4.2,C
+V-03,Bluetooth OBD2 Scanner,Automotive,WH-Gamma,79,199,349,22.0,7.08,2026-06-26,Critical,1738.0,11.1,C
+V-02,Portable Air Compressor,Automotive,WH-Delta,56,140,192,30.0,11.17,2026-06-26,Critical,1680.0,5.0,C
+H-04,Cast Iron Skillet Set,Home & Kitchen,WH-Beta,33,83,140,40.0,7.31,2026-06-27,Critical,1320.0,4.5,C
+A-04,Active Shorts,Apparel,WH-Beta,61,153,235,18.0,6.32,2026-07-08,Critical,1098.0,9.6,C
+E-04,Wireless Mechanical Keyboard,Electronics,WH-Delta,531,192,316,0.0,10.85,2026-06-25,Optimal,0.0,48.9,C
+E-02,Noise Cancelling Headphones,Electronics,WH-Beta,0,168,221,120.0,5.27,2026-06-21,Out of Stock,0.0,0.0,C
+E-01,Smartwatch Elite,Electronics,WH-Beta,0,174,260,95.0,9.78,2026-06-22,Out of Stock,0.0,0.0,C
+H-02,Air Purifier Pro,Home & Kitchen,WH-Gamma,0,83,148,110.0,11.45,2026-07-05,Out of Stock,0.0,0.0,C

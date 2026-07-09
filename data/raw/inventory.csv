@@ -1,0 +1,81 @@
+product_id,product_name,category,warehouse_id,current_stock,safety_stock,reorder_point,unit_cost,stock_turnover,last_replenished
+E-01,Smartwatch Elite,Electronics,WH-Alpha,119,65,96,95,2.22,2026-06-26
+E-01,Smartwatch Elite,Electronics,WH-Beta,0,174,260,95,9.78,2026-06-22
+E-01,Smartwatch Elite,Electronics,WH-Gamma,704,196,344,95,9.76,2026-06-21
+E-01,Smartwatch Elite,Electronics,WH-Delta,154,84,142,95,9.56,2026-07-04
+E-02,Noise Cancelling Headphones,Electronics,WH-Alpha,255,165,270,120,2.39,2026-06-27
+E-02,Noise Cancelling Headphones,Electronics,WH-Beta,,168,221,120,5.27,2026-06-21
+E-02,Noise Cancelling Headphones,Electronics,WH-Gamma,329,112,156,120,7.02,2026-07-02
+E-02,Noise Cancelling Headphones,Electronics,WH-Delta,274,90,124,120,4.95,2026-06-20
+E-03,Ultra HD Projector,Electronics,WH-Alpha,111,72,122,280,4.26,2026-06-24
+E-03,Ultra HD Projector,Electronics,WH-Beta,202,60,98,280,2.9,2026-06-28
+E-03,Ultra HD Projector,Electronics,WH-Gamma,82,43,61,280,4.62,2026-06-25
+E-03,Ultra HD Projector,Electronics,WH-Delta,123,42,68,280,8.2,2026-06-30
+E-04,Wireless Mechanical Keyboard,Electronics,WH-Alpha,494,191,279,65,6.64,2026-06-27
+E-04,Wireless Mechanical Keyboard,Electronics,WH-Beta,62,155,251,65,2.37,2026-07-09
+E-04,Wireless Mechanical Keyboard,Electronics,WH-Gamma,433,199,270,65,5.71,2026-07-02
+E-04,Wireless Mechanical Keyboard,Electronics,WH-Delta,531,192,316,N/A,10.85,2026-06-25
+E-05,USB-C Hub Pro,Electronics,WH-Alpha,560,148,254,35,8.9,2026-07-04
+E-05,USB-C Hub Pro,Electronics,WH-Beta,166,82,124,35,5.67,2026-06-20
+E-05,USB-C Hub Pro,Electronics,WH-Gamma,74,185,300,35,11.68,2026-07-04
+E-05,USB-C Hub Pro,Electronics,WH-Delta,76,192,328,35,8.39,2026-07-05
+A-01,All-Weather Jacket,Apparel,WH-Alpha,589,195,258,45,4.05,2026-06-24
+A-01,All-Weather Jacket,Apparel,WH-Beta,553,174,274,45,9.74,2026-07-05
+A-01,All-Weather Jacket,Apparel,WH-Gamma,609,168,268,45,7.4,2026-06-20
+A-01,All-Weather Jacket,Apparel,WH-Delta,227,169,228,45,9.88,2026-07-02
+A-02,Classic Hoodie,Apparel,WH-Alpha,178,138,180,25,3.14,2026-07-01
+A-02,Classic Hoodie,Apparel,WH-Beta,150,59,89,25,4.22,2026-06-30
+A-02,Classic Hoodie,Apparel,WH-Gamma,422,142,236,25,8.43,2026-07-03
+A-02,Classic Hoodie,Apparel,WH-Delta,139,54,97,25,9.12,2026-07-07
+A-03,Breathable Sneakers,Apparel,WH-Alpha,206,116,202,55,8.24,2026-07-07
+A-03,Breathable Sneakers,Apparel,WH-Beta,383,137,226,55,7.06,2026-07-04
+A-03,Breathable Sneakers,Apparel,WH-Gamma,45,114,193,55,10.78,2026-06-26
+A-03,Breathable Sneakers,Apparel,WH-Delta,486,132,228,55,10.27,2026-07-01
+A-04,Active Shorts,Apparel,WH-Alpha,229,109,181,18,11.54,2026-07-04
+A-04,Active Shorts,Apparel,WH-Beta,61,153,235,18,6.32,2026-07-08
+A-04,Active Shorts,Apparel,WH-Gamma,212,161,239,18,7.62,2026-06-20
+A-04,Active Shorts,Apparel,WH-Delta,497,150,225,18,11.16,2026-07-01
+A-05,Waterproof Backpack,Apparel,WH-Alpha,78,57,82,35,3.55,2026-06-29
+A-05,Waterproof Backpack,Apparel,WH-Beta,343,122,210,35,4.79,2026-07-07
+A-05,Waterproof Backpack,Apparel,WH-Gamma,243,83,125,35,8.75,2026-06-27
+A-05,Waterproof Backpack,Apparel,WH-Delta,391,133,213,35,4.73,2026-07-09
+H-01,Precision Coffee Maker,Home & Kitchen,WH-Alpha,308,164,288,85,8.57,2026-07-07
+H-01,Precision Coffee Maker,Home & Kitchen,WH-Beta,280,60,100,85,7.3,2026-07-08
+H-01,Precision Coffee Maker,Home & Kitchen,WH-Gamma,204,106,161,85,11.41,2026-07-03
+H-01,Precision Coffee Maker,Home & Kitchen,WH-Delta,467,139,242,85,2.82,2026-07-09
+H-02,Air Purifier Pro,Home & Kitchen,WH-Alpha,248,116,175,110,7.12,2026-07-05
+H-02,Air Purifier Pro,Home & Kitchen,WH-Beta,229,101,136,110,5.08,2026-06-29
+H-02,Air Purifier Pro,Home & Kitchen,WH-Gamma,0,83,148,110,11.45,2026-07-05
+H-02,Air Purifier Pro,Home & Kitchen,WH-Delta,271,165,277,110,6.31,2026-06-30
+H-03,Self-Heating Smart Mug,Home & Kitchen,WH-Alpha,176,69,108,24,5.54,2026-06-26
+H-03,Self-Heating Smart Mug,Home & Kitchen,WH-Beta,271,109,182,24,5.13,2026-07-08
+H-03,Self-Heating Smart Mug,Home & Kitchen,WH-Gamma,211,114,171,24,11.66,2026-07-01
+H-03,Self-Heating Smart Mug,Home & Kitchen,WH-Delta,243,75,133,24,6.37,2026-07-02
+H-04,Cast Iron Skillet Set,Home & Kitchen,WH-Alpha,89,65,98,40,9.46,2026-06-22
+H-04,Cast Iron Skillet Set,Home & Kitchen,WH-Beta,33,83,140,40,7.31,2026-06-27
+H-04,Cast Iron Skillet Set,Home & Kitchen,WH-Gamma,297,79,133,40,3.48,2026-06-27
+H-04,Cast Iron Skillet Set,Home & Kitchen,WH-Delta,94,65,92,40,2.75,2026-06-24
+H-05,Chef Knife Set,Home & Kitchen,WH-Alpha,508,192,309,75,8.81,2026-06-28
+H-05,Chef Knife Set,Home & Kitchen,WH-Beta,826,182,295,75,11.71,2026-07-03
+H-05,Chef Knife Set,Home & Kitchen,WH-Gamma,256,97,147,75,7.91,2026-06-24
+H-05,Chef Knife Set,Home & Kitchen,WH-Delta,116,102,136,75,4.87,2026-07-02
+V-01,4K Dash Camera,Automotive,WH-Alpha,58,146,261,60,5.84,2026-06-28
+V-01,4K Dash Camera,Automotive,WH-Beta,209,137,243,60,7.72,2026-06-21
+V-01,4K Dash Camera,Automotive,WH-Gamma,277,78,124,60,10.11,2026-06-30
+V-01,4K Dash Camera,Automotive,WH-Delta,70,175,313,60,2.39,2026-06-27
+V-02,Portable Air Compressor,Automotive,WH-Alpha,480,156,280,30,11.18,2026-07-02
+V-02,Portable Air Compressor,Automotive,WH-Beta,159,108,182,30,5.35,2026-06-27
+V-02,Portable Air Compressor,Automotive,WH-Gamma,183,99,156,30,11.64,2026-06-22
+V-02,Portable Air Compressor,Automotive,WH-Delta,56,140,192,30,11.17,2026-06-26
+V-03,Bluetooth OBD2 Scanner,Automotive,WH-Alpha,154,96,156,22,2.85,2026-06-25
+V-03,Bluetooth OBD2 Scanner,Automotive,WH-Beta,213,133,215,22,11.47,2026-06-25
+V-03,Bluetooth OBD2 Scanner,Automotive,WH-Gamma,79,199,349,22,7.08,2026-06-26
+V-03,Bluetooth OBD2 Scanner,Automotive,WH-Delta,210,52,75,22,9.66,2026-07-03
+V-04,LED Headlight Kit,Automotive,WH-Alpha,174,78,140,35,7.08,2026-06-24
+V-04,LED Headlight Kit,Automotive,WH-Beta,389,130,217,35,8.18,2026-06-22
+V-04,LED Headlight Kit,Automotive,WH-Gamma,351,139,191,35,11.03,2026-06-27
+V-04,LED Headlight Kit,Automotive,WH-Delta,390,158,208,35,8.11,2026-06-20
+V-05,Jumper Cables Heavy Duty,Automotive,WH-Alpha,317,162,274,18,9.84,2026-06-20
+V-05,Jumper Cables Heavy Duty,Automotive,WH-Beta,427,185,258,18,9.69,2026-07-01
+V-05,Jumper Cables Heavy Duty,Automotive,WH-Gamma,268,166,257,18,8.05,2026-07-06
+V-05,Jumper Cables Heavy Duty,Automotive,WH-Delta,322,180,238,18,9.11,2026-06-21
